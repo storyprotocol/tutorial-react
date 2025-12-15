@@ -15,13 +15,13 @@
     "abitype": "^1.0.0",
     "connectkit": "^1.7.1",
     "encoding": "^0.1.13",
-    "next": "14.1.0",
+    "next": "14.2.35",
     "pino-pretty": "^10.3.1",
     "react": "^18",
     "react-dom": "^18",
     "ts-node": "^10.9.2",
     "viem": "^2.7.9",
-    "wagmi": "^2.5.7"
+    "wagmi": "2.17.1"
   },
   "devDependencies": {
     "@types/node": "^20",
